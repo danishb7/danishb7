@@ -1,47 +1,30 @@
-# Hey there 👋 
-#### I'm Danish Bhatkar, and I build **reliable backend systems**, **data workflows**, and **cloud-native solutions**.
+# Danish Bhatkar
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+%2F+Python+Developer;Python+%7C+AWS+%7C+SQL+%7C+PostgreSQL;Reliable+backends+%26+data+workflows+on+AWS&font=Fira%20Code&center=true&width=920&height=50&duration=3200&pause=900&color=58A6FF&vCenter=true&fontSize=21" alt="Typing introduction" />
-</p>
+**Software Engineer | Python · AWS · Backend & Data Engineering**
 
-**Software / Python Developer** with experience in **Python**, **SQL**, **AWS**, and **PostgreSQL**, with a strong foundation in **data science** and **machine learning** from earlier roles and projects.
+I'm a software engineer specializing in Python, AWS, cloud-native backend systems and distributed data processing. As a Technical Consultant at Perficient, I support LPL Financial as a Python Developer, building and maintaining production systems. I hold an MS in Computer Science from Clemson University and have worked in analytics, model fine-tuning and computer vision.
 
-## 🚀 About Me
-- I work primarily as a **Python developer** on **cloud-based platforms**, shipping and supporting production systems that move and transform large volumes of data with **AWS** (e.g. Step Functions, Glue, Lambda, S3, Kafka, DynamoDB, EventBridge), **PostgreSQL**, **SQL**, and tools like **Postman**.
-- I maintain a strong foundation in **data science**, including **predictive modeling**, **feature engineering**, **ML workflows**, and **analytics**.
-- I focus on end-to-end delivery, from **root-cause analysis** in production to **optimization** of data pipelines, and I continue to deepen my expertise in **software delivery** and **data-driven** solutions.
+## What I Work On
 
-## 💼 Where I've Worked
-- **Python Developer (Sep 2025 - Present)** at **Perficient** (client: **LPL Financial**) on the **ASOR** platform — production support, releases, and legacy-to-modern migration using **Python**, **SQL**, **PostgreSQL**, **Postman**, and **AWS** (Step Functions, Glue, Lambda, S3, Kafka, DynamoDB, EventBridge); recently improved runtime on a high-volume **Glue** ETL job by about **27%**.
-- **ML Engineer (Jan 2025 - Jun 2025)** at **Clemson University**, working on **PEFT LoRA** techniques to improve **fine-tuning** efficiency and accuracy of **foundation models**.
-- **Data Analyst (Dec 2020 - Jul 2023)** at **Godrej & Boyce Mfg. Co. Ltd.**, where I optimized reporting processes, integrated diverse datasets, and delivered insights through **Power BI** and **SQL**.
+- **Cloud-native engineering.** I build event-driven workflows with AWS Lambda and coordinate multi-step jobs with Step Functions.
+- **Distributed data processing.** I build and tune large-scale ETL pipelines with AWS Glue and PySpark, including jobs that support production data migrations.
+- **Performance and scalability.** I've shortened Glue job runtimes and improved pipeline throughput by tuning PostgreSQL expression indexes.
+- **Engineering delivery.** I modernize workloads across repositories, automate infrastructure and releases, write integration tests and troubleshoot production incidents.
 
-## 🔧 Stuff I've Built Recently
-- **[ETF Investment Advisor](https://github.com/danishb7/etf-investment-advisor)**: Local-first full-stack advisor (**FastAPI**, **React**, **SQL**) that scores US ETFs with transparent rules, macro/sentiment overlays, and portfolio simulation.
-- **[Dev Navigator (CodePal)](https://github.com/danishb7/dev-navigator)**: **FastAPI** web app that turns a project folder into a structured Markdown report with **OpenAI**; includes full test coverage and CI.
-- **[Job Seeker](https://github.com/danishb7/job-seeker)**: **FastAPI** app that uses an **OpenAI** agent with **web search** to find U.S. job postings from Markdown preferences; auto-saves results to CSV.
-- **[Wildfire Detection with ResNet-50](https://github.com/danishb7/Wildfire-Detection-with-ResNet-50)**: Wildfire image classification using **ResNet-50** and **PyTorch**.
-- **[Text-CRS Framework](https://github.com/danishb7/Text-CRS_NTS_Final)**: Extends the **TextCRS** framework to defend against sentence-level adversarial attacks using **LSTM** and **BERT**.
+## Technology stack
 
-## 🛠️ My Toolkit
-- **Software & Backend Development**: Python, SQL, Git, Spark SQL (ETL-oriented)
-- **Cloud & Data Engineering (AWS)**: Step Functions, Glue, Lambda, S3, DynamoDB, EventBridge, MSK/Kafka-related workflows, CI/CD
-- **Databases & Data Processing**: PostgreSQL, SQL (joins, CTEs, window functions), ETL, data cleansing, Pandas, NumPy
-- **APIs & Quality**: Postman, testing and troubleshooting integration and data flows
-- **Data Science & Machine Learning**: Scikit-learn, TensorFlow, Keras, PyTorch, OpenAI API, LangChain, Gymnasium; feature engineering
-- **Data Visualization & Analytics**: Power BI (DAX, Power Query), Tableau, Seaborn, Matplotlib, Excel (VBA), Alteryx
+| Area | Technologies |
+| --- | --- |
+| ![Languages](https://img.shields.io/badge/Languages-34495E?style=flat) | Python, SQL |
+| ![Cloud & Serverless](https://img.shields.io/badge/Cloud_%26_Serverless-34495E?style=flat) | AWS Lambda, Step Functions, S3, DynamoDB, Kinesis, EventBridge, CloudWatch |
+| ![Data Engineering](https://img.shields.io/badge/Data_Engineering-34495E?style=flat) | AWS Glue, Apache Spark, PySpark, PostgreSQL |
+| ![Backend & Testing](https://img.shields.io/badge/Backend_%26_Testing-34495E?style=flat) | FastAPI, Boto3, pytest, REST APIs |
+| ![DevOps & Infrastructure](https://img.shields.io/badge/DevOps_%26_Infrastructure-34495E?style=flat) | Terraform, GitHub Actions, Octopus Deploy, Git |
 
-### Tech stack
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,aws,postgres,mysql,cpp,js&perline=6&theme=light" alt="Python, AWS, PostgreSQL, SQL, C++, JavaScript" />
-  <br /><br />
-  <img src="https://skillicons.dev/icons?i=css,git,github,postman,linux,bash&perline=6&theme=light" alt="CSS, Git, GitHub, Postman, Linux, Bash" />
-</div>
+## Selected projects
 
-## 📫 Contact Me
-- **GitHub**: [danishb7](https://github.com/danishb7)
-- **LinkedIn**: [danish-bhatkar](https://www.linkedin.com/in/danish-bhatkar)
-- **Email**: bhatkardanish7@gmail.com | dbhatka@clemson.edu
+- **[Personalized News](https://github.com/danishb7/personalized-news)** uses AWS SAM to deploy a scheduled pipeline. EventBridge triggers Lambda to rank RSS stories, deduplicate links in DynamoDB and email a digest through SES.
+- **[WisePick](https://wisepick.berrymocha.com/)** uses Android unlock events to prompt check-ins and summarizes pickup habits on the device. [Google Play](https://play.google.com/store/apps/details?id=com.berrymocha.wisepick&pcampaignid=web_share)
+- **[ETF Investment Advisor](https://github.com/danishb7/etf-investment-advisor)** combines a FastAPI backend, React interface and SQL storage for ETF scoring and portfolio simulation.
 
-Looking forward to connecting with you and collaborating on software, data, and cloud projects! 😎
+[LinkedIn](https://www.linkedin.com/in/danish-bhatkar) · [bhatkardanish7@gmail.com](mailto:bhatkardanish7@gmail.com)
