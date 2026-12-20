@@ -24,11 +24,7 @@ I'm a software engineer specializing in Python, AWS, cloud-native backend system
 ## Selected projects
 
 - **[Personalized News](https://github.com/danishb7/personalized-news)** uses AWS SAM to deploy a scheduled pipeline. EventBridge triggers Lambda to rank RSS stories, deduplicate links in DynamoDB and email a digest through SES.
-- **[WisePick](https://wisepick.berrymocha.com/)** uses Android unlock events to prompt check-ins and summarizes pickup habits on the device.
+- **[WisePick](https://wisepick.berrymocha.com/)** uses Android unlock events to prompt check-ins and summarizes pickup habits on the device. [Google Play](https://play.google.com/store/apps/details?id=com.berrymocha.wisepick&pcampaignid=web_share)
 - **[ETF Investment Advisor](https://github.com/danishb7/etf-investment-advisor)** combines a FastAPI backend, React interface and SQL storage for ETF scoring and portfolio simulation.
-
-## Open source
-
-**[Moto #10735](https://github.com/getmoto/moto/pull/10735)** (open PR) adds support for stopping AWS Glue job runs in batches, with tests for retries and partial failures.
 
 [LinkedIn](https://www.linkedin.com/in/danish-bhatkar) · [bhatkardanish7@gmail.com](mailto:bhatkardanish7@gmail.com)
